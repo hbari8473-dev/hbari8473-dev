@@ -1,3 +1,36 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bg-gradient)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
+
+  <!-- Decorative Accents -->
+  <circle cx="1080" cy="70" r="150" fill="#3b82f6" fill-opacity="0.15" />
+  <circle cx="1000" cy="250" r="100" fill="#ffffff" fill-opacity="0.06" />
+
+  <!-- Accent Bar -->
+  <rect x="80" y="95" width="48" height="4" rx="2" fill="#38bdf8" />
+
+  <!-- Main Name -->
+  <text x="80" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.5" fill="#ffffff">
+    Huzaifah Bari
+  </text>
+
+  <!-- Subtitle -->
+  <text x="80" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">
+    Software Developer • Builder • Creator
+  </text>
+</svg>
 
 
 ## Hi there 👋
