@@ -4,6 +4,8 @@
 
 
 ## Hi there 👋
+![Static Badge](https://img.shields.io/badge/HuzaifahBari)
+
 
 
 <h3>👨‍💻 Programming and Markup Languages</h3>
