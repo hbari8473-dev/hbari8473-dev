@@ -1,36 +1,103 @@
-<svg xmlns="http://w3.org" viewBox="0 0 1200 300" width="1200" height="300">
-  <defs>
-    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="50%" stop-color="#1e293b" />
-      <stop offset="100%" stop-color="#2563eb" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
-    </pattern>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="396.875mm"
+   height="109.1133mm"
+   viewBox="0 0 396.875 109.1133"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="27.449356"
+       y="163.89365"
+       width="1582.6484"
+       height="310.84464"
+       id="rect1" />
+    <rect
+       x="27.449356"
+       y="163.89365"
+       width="1578.1014"
+       height="58.948696"
+       id="rect15" />
   </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="300" rx="16" fill="url(#bg-gradient)" />
-  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
-
-  <!-- Decorative Accents -->
-  <circle cx="1080" cy="70" r="150" fill="#3b82f6" fill-opacity="0.15" />
-  <circle cx="1000" cy="250" r="100" fill="#ffffff" fill-opacity="0.06" />
-
-  <!-- Accent Bar -->
-  <rect x="80" y="95" width="48" height="4" rx="2" fill="#38bdf8" />
-
-  <!-- Main Name -->
-  <text x="80" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.5" fill="#ffffff">
-    Huzaifah Bari
-  </text>
-
-  <!-- Subtitle -->
-  <text x="80" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">
-    Software Developer • Builder • Creator
-  </text>
+  <g
+     id="layer1"
+     transform="translate(93.4375,-31.817509)">
+    <rect
+       style="fill:#0d1116;fill-opacity:1;fill-rule:evenodd;stroke-width:0.588885;-inkscape-stroke:none"
+       id="rect2"
+       width="396.875"
+       height="109.1133"
+       x="-93.4375"
+       y="31.817509" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.24045605,0,0,0.24045605,-98.353002,10.607303)"
+       id="text1"
+       style="font-size:28px;line-height:1.25;font-family:Arial;-inkscape-font-specification:Arial;text-align:end;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#b3b3b3"
+       x="1528.801"
+       y="0"><tspan
+         x="549.50000"
+         y="189.37104"
+         id="tspan3"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan2">  _   _                 _  __       _       ____             _ 
+</tspan></tspan><tspan
+         x="549.50000"
+         y="224.62642"
+         id="tspan5"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan4"> | | | |_   _ ______ _ (_)/ _| __ _| |__   | __ )  __ _ _ __(_)
+</tspan></tspan><tspan
+         x="549.50000"
+         y="259.88181"
+         id="tspan7"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan6"> | |_| | | | |_  / _` || | |_ / _` | '_ \  |  _ \ / _` | '__| |
+</tspan></tspan><tspan
+         x="549.50000"
+         y="295.13718"
+         id="tspan9"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan8"> |  _  | |_| |/ / (_| || |  _| (_| | | | | | |_) | (_| | |  | |
+</tspan></tspan><tspan
+         x="549.50000"
+         y="330.39255"
+         id="tspan11"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan10"> |_| |_|\__,_/___\__,_||_|_|  \__,_|_| |_| |____/ \__,_|_|  |_|
+</tspan></tspan><tspan
+         x="1610.0977"
+         y="365.64792"
+         id="tspan13"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan12">
+</tspan></tspan><tspan
+         x="1005.2973"
+         y="400.90329"
+         id="tspan29"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan14">Python
+</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.24045605,0,0,0.24045605,-79.962752,74.287562)"
+       id="text15"
+       style="font-size:28px;line-height:1.25;font-family:Arial;-inkscape-font-specification:Arial;text-align:start;letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect15);display:inline;fill:#b3b3b3"
+       x="1515.5393"
+       y="0"><tspan
+         x="27.449219"
+         y="189.37104"
+         id="tspan31"><tspan
+           style="font-weight:bold;font-family:Monospace;-inkscape-font-specification:'Monospace Bold'"
+           id="tspan30">$ npx huzaifahbari</tspan></tspan></text>
+  </g>
 </svg>
+
 
 
 ## Hi there 👋
